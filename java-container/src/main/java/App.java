@@ -70,8 +70,8 @@ public class App {
 
         public PositionCovariance positionCovariance;
 
-        public int trackQuality; // Range 1-15
-        public int trackCategory; // 0 = AIR, 1 = SURFACE
+        public int trackQuality;
+        public int trackCategory;
         public int requestedPayload;
 
         public static class OwnshipLocation {
@@ -83,10 +83,10 @@ public class App {
         public OwnshipLocation ownshipLocation;
 
         public static class SensorParameters {
-            public double azimuthError;      // degrees
-            public double elevationError;    // degrees
-            public double rangeError;        // meters
-            public double updateRateInterval; // seconds
+            public double azimuthError;     
+            public double elevationError;   
+            public double rangeError;     
+            public double updateRateInterval; 
         }
 
         public SensorParameters sensorParameters;
